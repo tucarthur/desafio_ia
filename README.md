@@ -66,22 +66,7 @@ Then re-run `pip install -r requirements.txt`.
     ```bash
     python src/model_inference.py --rgb /path/to/image.png --modelpath /path/to/model.pth --output /path/to/mask.png
     ```
-
-## Notebook / SegFormer (optional)
-
-There is a notebook in the workspace that demonstrates using Hugging Face SegFormer (`nvidia/segformer-b0-finetuned-ade-512-512`). If you want to use that instead of DeepLab:
-
-- Install the Hugging Face extras (already listed in `requirements.txt`): `transformers` and `timm`.
-- If imports like `SegformerForSemanticSegmentation` fail, prefer `AutoModelForSemanticSegmentation` and `AutoFeatureExtractor` which will load the model architecture automatically.
-
-Example snippet used in the notebook:
-
-```python
-from transformers import AutoModelForSemanticSegmentation, AutoFeatureExtractor
-model = AutoModelForSemanticSegmentation.from_pretrained("nvidia/segformer-b0-finetuned-ade-512-512")
-feature_extractor = AutoFeatureExtractor.from_pretrained("nvidia/segformer-b0-finetuned-ade-512-512")
-```
-
+ 
 ## System / performance notes
 
 - For training on large datasets use a GPU and a proper PyTorch build matching your CUDA version.
@@ -89,7 +74,6 @@ feature_extractor = AutoFeatureExtractor.from_pretrained("nvidia/segformer-b0-fi
 
 ## Troubleshooting
 
-- `ImportError` for SegFormer classes: upgrade `transformers` to >=4.30.0 and `timm` >=0.9.12 and restart your environment. If the issue persists, use the AutoModel/AutoFeatureExtractor pattern described above.
 - `rasterio` installation errors: install system GDAL first (see notes above).
 
 ## License & Contributing
