@@ -76,11 +76,3 @@ Then re-run `pip install -r requirements.txt`.
 
 - `rasterio` installation errors: install system GDAL first (see notes above).
 
-## License & Contributing
-
-This is a small utility repo — add a LICENSE file if you plan to share it publicly. Contributions welcome: open an issue or PR with a short description.
-
-## Contact
-
-If you want help getting the environment running, tell me which OS and Python version you're using and whether you'll use GPU (CUDA) or CPU-only.
-#README
