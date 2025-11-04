@@ -1,1 +1,10 @@
-#requirements.txt
+# Project requirements for desafio_ia
+# Core dependencies used by scripts in /src
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+Pillow>=9.0.0
+opencv-python>=4.6.0
+rasterio>=1.4.0
+tqdm>=4.60.0
+
